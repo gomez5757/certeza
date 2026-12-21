@@ -1,4 +1,6 @@
 # certeza
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gomez5757-certeza-9841d149/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gomez5757-certeza-9841d149)
+
 
 **English** · [Español](docs/i18n/README.es.md) · [中文](docs/i18n/README.zh.md) · [हिन्दी](docs/i18n/README.hi.md) · [Português](docs/i18n/README.pt.md) · [Français](docs/i18n/README.fr.md) · [Deutsch](docs/i18n/README.de.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md) · [Русский](docs/i18n/README.ru.md) · [العربية](docs/i18n/README.ar.md)
 
